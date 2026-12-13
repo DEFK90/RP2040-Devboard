@@ -20,14 +20,6 @@ A breadboardfriendly devboard I'm building aroud the Raspberry Pi **RP2040** in 
 | **LEDs** | Power LED + User LED (`GP25`) | `0603` / `0805` | Power check and a basic blink LED |
 | **Headers** | `2× 1×20` Pin Headers | `2.54 mm` pitch | Breaks out GPIOs, power, and SWD on a breadboard |
 
-# Checklist
-- [x] Started the KiCad project (`RP2040_Devboard`)
-- [ ] Wired up the schematic (power, USB-C, crystal, QSPI flash, decoupling caps, headers)
-- [ ] Passed ERC with 0 errors
-- [ ] Laid out the PCB, routed USB + power, and poured ground
-- [ ] Passed DRC with 0 errors
-- [ ] Exported Gerbers, drill files, BOM, and CPL
-
 # Repo Layout
 - `RP2040_Devboard.kicad_pro` — Kicad project file
 - `RP2040_Devboard.kicad_sch` — Schematic
