@@ -34,8 +34,4 @@ A breadboardfriendly devboard I'm building aroud the Raspberry Pi **RP2040** in 
 - `RP2040_Devboard.kicad_pcb` — PCB layout
 - `fab/` — Gerbers, drills, BOM, and CPL files
 
-## Code & Firmware
-Since it uses the standard RP2040 setup (12 MHz crystal, QSPI flash, and a BOOTSEL button), it works with:
-- **Raspberry Pi Pico C/C++ SDK**
-- **MicroPython & CircuitPython**
-- **Arduino RP2040 cores**
+
