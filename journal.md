@@ -10,6 +10,16 @@ finally got the entire schematic heres everything I added:
  27Ω resistors on the USB data lines,
  the 12MHz crystal with 33pF load caps and a 1K damping resistor, he W25Q16 flash chip, Broke out all the GPIOs, power, and SWD pins
  <img width="900" height="580" alt="image" src="https://github.com/user-attachments/assets/f3e212a9-38e0-4e87-81e8-03dc1088e510" />
-the schematic picture is above. AND hence finished!!!
+the schematic picture is above 
+
+
+
+## FOOTPRINTS donee
+
+<img width="631" height="567" alt="image" src="https://github.com/user-attachments/assets/ea9f5534-a151-4337-9b6f-d902c15f7c82" />
+<img width="606" height="99" alt="image" src="https://github.com/user-attachments/assets/06a30832-130a-4962-808c-5fee41451f12" />
+
+
+
 
 
