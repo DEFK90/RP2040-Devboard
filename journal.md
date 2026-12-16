@@ -3,7 +3,7 @@
 started laying out the schematic for my RP2040 devboard in ki cad today!!! Got the main microcontroller placed and wired up the 3V3 and 1V1 power rails. To keep the power clean, I put together two rows of 0.1uF and 1uF decoupling capacitors
 <img width="698" height="432" alt="image" src="https://github.com/user-attachments/assets/695602ef-e1f5-4408-a16e-d073247f8fa5" />
 
-##Finishished the Schematic!! yay
+##Finishished the Schematic!! yay / 1h 45m
 
 finally got the entire schematic heres everything I added:
  an MCP1700 3.3V ldo with two 10uF bulk caps,
@@ -14,7 +14,7 @@ the schematic picture is above
 
 
 
-## FOOTPRINTS donee
+## FOOTPRINTS donee / 30m
 
 <img width="631" height="567" alt="image" src="https://github.com/user-attachments/assets/ea9f5534-a151-4337-9b6f-d902c15f7c82" />
 <img width="606" height="99" alt="image" src="https://github.com/user-attachments/assets/06a30832-130a-4962-808c-5fee41451f12" />
