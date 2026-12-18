@@ -22,8 +22,8 @@ the schematic picture is above
 
 ## Updated the PCB
 
-<img width="767" height="547" alt="image" src="https://github.com/user-attachments/assets/42f4a91d-b7c8-41c5-88c8-
-c8302c6086d4" />
+<img width="767" height="547" alt="image" src="https://github.com/user-attachments/assets/42f4a91d-b7c8-41c5-88c8-c8302c6086d4" />
+
 
 ## Positioning
 
